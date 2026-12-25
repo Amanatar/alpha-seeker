@@ -1,8 +1,8 @@
-# Alpha Seeker v2.0 — Causal Multi-Agent Strategy Synthesis & Adversarial Falsification
+﻿# Alpha Seeker v2.0 — Causal Multi-Agent Strategy Synthesis & Adversarial Falsification
 
 <div align="center">
 
-[![CI Verified](https://github.com/Amanatar/google-ai-agents-intensive/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/Amanatar/google-ai-agents-intensive/actions)
+[![CI Verified](https://github.com/Amanatar/alpha-seeker/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/Amanatar/alpha-seeker/actions)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Google ADK](https://img.shields.io/badge/Google-Agent_Development_Kit-4285F4?logo=google&logoColor=white)](https://github.com/google/agent-development-kit)
 [![Pydantic v2](https://img.shields.io/badge/Contracts-Pydantic_v2-05998B.svg)](https://docs.pydantic.dev/)
@@ -54,7 +54,7 @@ Full verifiable tables and per-trial diagnostics live in [`results/RESULTS.md`](
 ## Architecture & Repository Layout
 
 ```text
-google-ai-agents-intensive/
+alpha-seeker/
 ├── src/alpha_seeker/
 │   ├── contracts.py        # Pydantic v2 blackboard, hypotheses, gates, OOS & trace schemas
 │   ├── data_layer.py       # Strict F_t market store + SHA-256 manifest + future-scramble invariance test
@@ -86,8 +86,8 @@ google-ai-agents-intensive/
 ## Quickstart & Verification
 
 ```bash
-git clone https://github.com/Amanatar/google-ai-agents-intensive.git
-cd google-ai-agents-intensive
+git clone https://github.com/Amanatar/alpha-seeker.git
+cd alpha-seeker
 
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
